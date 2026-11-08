@@ -20,11 +20,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1793540411,
-        "narHash": "sha256-fiPJ88izTVucjeo2EQ3jk4aWmLg03I1D4vxnX2QjEgE=",
+        "lastModified": 1794042290,
+        "narHash": "sha256-ziZn2PvCJE5JEEpqTdxXwJpPB+L3YqoCpTAMCzyaP3U=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "0bb2eedc20e4739f29e8045034f2828ad7054f8f",
+        "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
         "type": "github"
       },
       "original": {
@@ -63,11 +63,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793623734,
-        "narHash": "sha256-caMfxcx0/Ac3HfFRq91tdh3r6sj36OiHCY0NrjWwOPU=",
+        "lastModified": 1794181594,
+        "narHash": "sha256-qfS3G8LHutdC1Iawxa/5gGvcyYLA64fsv1qu8FrNCkM=",
         "owner": "Ezyrath",
         "repo": "ue-linux-win64",
-        "rev": "9d900107103bca53856e6f6813316b9bf9afc29f",
+        "rev": "489a17744ed0cc78c2d7464249f440c5366d28a4",
         "type": "github"
       },
       "original": {
