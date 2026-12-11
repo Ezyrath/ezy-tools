@@ -63,11 +63,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796608465,
-        "narHash": "sha256-z21x9u+tELZjH62GRsUH3Q0uEXcZYl7O1DEA1x0V284=",
+        "lastModified": 1796997294,
+        "narHash": "sha256-xsvomzYR2goeL3H6RPGsgvTIHPL9NImpbmP9Dv3THKk=",
         "owner": "Ezyrath",
         "repo": "ue-linux-win64",
-        "rev": "d1d562bd7b3862d83c3ad07b6c6f3ed8de848292",
+        "rev": "e9aecdd65bdc173b86532b9d87d2189d02fa2686",
         "type": "github"
       },
       "original": {
