@@ -40,7 +40,7 @@ Unreal Engine source manager, build automation, and project workflow helper.
 
 | Command                        | Description                                                                                                                                                |
 |:-------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `ezy_unreal list`              | Lists all installed Unreal Engine versions/commits under `~/.local/share/unreal-engine`.                                                                   |
+| `ezy_unreal list`              | Lists all installed Unreal Engine commits and their engine version under `~/.local/share/unreal-engine`.                                                   |
 | `ezy_unreal install <COMMIT>`  | Clones and compiles Unreal Engine from source for the specified Git commit, tag, or branch.                                                                |
 | `ezy_unreal delete <COMMIT>`   | Deletes the specified engine build and cleans engine association in `Install.ini`.                                                                         |
 | `ezy_unreal run <COMMIT>`      | Runs Unreal Editor for the specified version (loads project if a `.uproject` is in the current directory).                                                 |
